@@ -7,7 +7,7 @@ I build user-facing products across AI, learning, and workflow tools. My work sp
 ## Selected work
 
 - **[Admitigo](https://www.admitigo.com/)** — An AI-powered study-abroad application copilot. I built the product across its Next.js and TypeScript application, AI workflows, and supporting services. The source code is private; the product is available at [admitigo.com](https://www.admitigo.com/).
-- **[Japanese Study](https://github.com/YunxuanSheng/japanese-study)** — An independent Japanese-learning and JLPT-preparation service, with a Python backend and browser UI. It powers the [Study experience](https://www.admitigo.com/study); the public source keeps learner data and question content separate.
+- **Japanese Study** — An independent Japanese-learning and JLPT-preparation service with a Python backend and browser UI. It powers the [Study experience](https://www.admitigo.com/study); its source repository is private.
 
 ## Open-source contributions
 
@@ -21,4 +21,4 @@ These upstream pull requests are **open and awaiting maintainer review**; none a
 
 React · TypeScript · Next.js · AI product interfaces · accessibility · testing and CI/CD
 
-[LinkedIn](https://www.linkedin.com/in/yunxuan-sheng-1aa119241) · [Japanese Study source](https://github.com/YunxuanSheng/japanese-study) · [Admitigo](https://www.admitigo.com/)
+[LinkedIn](https://www.linkedin.com/in/yunxuan-sheng-1aa119241) · [Admitigo](https://www.admitigo.com/) · [Japanese Study](https://www.admitigo.com/study)
