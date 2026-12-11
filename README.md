@@ -4,6 +4,14 @@
 
 I build user-facing products across AI, learning, and workflow tools. My work spans React and TypeScript interfaces, streaming AI experiences, frontend architecture, testing, and delivery automation. I hold an M.S. in Electrical and Computer Engineering from the University of Michigan.
 
+## Technology for good
+
+I want to use technology to improve social well-being and make useful tools more accessible. I am especially interested in education, accessibility, community services, and humanitarian support.
+
+**Open to remote, part-time technical volunteering.** If your nonprofit, community group, or public-interest project needs help with web development, accessible interfaces, or software testing, I would be glad to hear from you. I can usually contribute **5–8 hours per week**, with scope and timing agreed together.
+
+Contact me via [email](mailto:yunxuansheng@outlook.com) or [LinkedIn](https://www.linkedin.com/in/yunxuan-sheng-1aa119241).
+
 ## Selected work
 
 - **[Admitigo](https://www.admitigo.com/)** — An AI-powered study-abroad application copilot. I built the product across its Next.js and TypeScript application, AI workflows, and supporting services. The source code is private; the product is available at [admitigo.com](https://www.admitigo.com/).
@@ -11,7 +19,7 @@ I build user-facing products across AI, learning, and workflow tools. My work sp
 
 ## Open-source contributions
 
-These upstream pull requests are **open and awaiting maintainer review**; none are presented as merged:
+Selected proposed fixes — **open and awaiting maintainer review**:
 
 - Accessibility: [axe-core #5610](https://github.com/dequelabs/axe-core/pull/5610) — subpixel rounding in a color-contrast check.
 - Developer tooling: [Chart.js #12636](https://github.com/chartjs/Chart.js/pull/12636) — stop traversal when a fallback chain is cyclic.
