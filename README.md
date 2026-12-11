@@ -4,6 +4,12 @@
 
 I build user-facing products across AI, learning, and workflow tools. My work spans React and TypeScript interfaces, streaming AI experiences, frontend architecture, testing, and delivery automation. I hold an M.S. in Electrical and Computer Engineering from the University of Michigan.
 
+## International outlook
+
+I am enthusiastic about building products for international users and working across cultures. I am interested in opportunities in **Japan, Singapore, Malaysia, the United States, Australia, New Zealand, and the UAE**, including overseas roles and cross-border product collaboration.
+
+**Japan is a particular focus.** I have earned the **JLPT N4 certificate** and am continuing to study Japanese. Building Japanese Study also connects my interest in language learning with hands-on product development.
+
 ## Technology for good
 
 I want to use technology to improve social well-being and make useful tools more accessible. I am especially interested in education, accessibility, community services, and humanitarian support.
