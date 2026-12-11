@@ -6,7 +6,7 @@ I build user-facing products across AI, learning, and workflow tools. My work sp
 
 ## Selected work
 
-- **[Admitigo — product case study](https://github.com/YunxuanSheng/admitigo-showcase)** — An AI-assisted study-abroad application workspace. Product workflow, my role, architecture, and tradeoffs. [Live product](https://www.admitigo.com/).
+- **[Admitigo — product case study](https://github.com/YunxuanSheng/admitigo-showcase)** — An AI-assisted study-abroad application workspace. Product workflow, my role, architecture, and tradeoffs. [Live product](https://www.admitigo.com/) · [Chrome extension](https://chromewebstore.google.com/detail/admitigo-application-assi/dpbgghbehofagmncaclgaboebdcogioj).
 - **[Japanese Study — product case study](https://github.com/YunxuanSheng/japanese-study-showcase)** — Japanese learning and JLPT preparation, connecting my own language study with product development. [Live service](https://www.admitigo.com/study) (sign-in required).
 
 Both showcases contain documentation only; application source repositories remain private.
