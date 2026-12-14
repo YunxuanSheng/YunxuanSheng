@@ -7,7 +7,7 @@ I build user-facing products across AI, learning, and workflow tools. My work sp
 ## Selected work
 
 **Admitigo** — Application form assistant and connected study-abroad workspace.  
-[Case study](https://github.com/YunxuanSheng/admitigo-showcase) · [Visual demo](https://github.com/YunxuanSheng/admitigo-showcase/blob/main/DEMO.md) · [Engineering note](https://github.com/YunxuanSheng/admitigo-showcase/blob/main/ENGINEERING.md) · [Product](https://www.admitigo.com/) · [Chrome extension](https://chromewebstore.google.com/detail/admitigo-application-assi/dpbgghbehofagmncaclgaboebdcogioj)
+[Open data & toolkit](https://github.com/YunxuanSheng/admitigo-open-data) · [Visual demo](https://github.com/YunxuanSheng/admitigo-open-data/blob/main/DEMO.md) · [Engineering note](https://github.com/YunxuanSheng/admitigo-open-data/blob/main/ENGINEERING.md) · [Product](https://www.admitigo.com/) · [Chrome extension](https://chromewebstore.google.com/detail/admitigo-application-assi/dpbgghbehofagmncaclgaboebdcogioj)
 
 **Japanese Study** — Japanese learning and JLPT preparation, built from my own learning needs.  
 [Case study](https://github.com/YunxuanSheng/japanese-study-showcase) · [Visual demo](https://github.com/YunxuanSheng/japanese-study-showcase/blob/main/DEMO.md) · [Engineering note](https://github.com/YunxuanSheng/japanese-study-showcase/blob/main/ENGINEERING.md) · [Product](https://www.admitigo.com/study) (sign-in required)
