@@ -16,11 +16,13 @@ Application source repositories remain private. The showcases contain screenshot
 
 ## Open-source contributions
 
-Selected proposed fixes — **open and awaiting maintainer review**:
+I contribute bug fixes, tests and documentation to open-source projects, mostly in accessibility, developer tooling and public-interest software.
 
-- Accessibility: [axe-core #5610](https://github.com/dequelabs/axe-core/pull/5610) — subpixel rounding in a color-contrast check.
-- Developer tooling: [Chart.js #12636](https://github.com/chartjs/Chart.js/pull/12636) — stop traversal when a fallback chain is cyclic.
-- Public-interest software: [Open Food Network #15114](https://github.com/openfoodfoundation/openfoodnetwork/pull/15114) — keep shopfront category filtering aligned with distributed variants.
+- **Accessibility and web standards** — [axe-core](https://github.com/dequelabs/axe-core), [MDN Web Docs](https://github.com/mdn/content)
+- **Developer tooling** — [Chart.js](https://github.com/chartjs/Chart.js), [qq](https://github.com/JFryy/qq)
+- **Public-interest software** — [Integreat CMS](https://github.com/digitalfabrik/integreat-cms) (multilingual information platform for newcomers), [Open Food Network](https://github.com/openfoodfoundation/openfoodnetwork), [ClassroomIO](https://github.com/classroomio/classroomio) (education), [OpenAerialMap](https://github.com/hotosm/openaerialmap)
+
+Fixes have been merged into MDN Web Docs and Integreat CMS; others are under review. [All pull requests](https://github.com/search?q=author%3AYunxuanSheng+is%3Apr+-user%3AYunxuanSheng&type=pullrequests)
 
 ## International outlook
 
