@@ -22,7 +22,7 @@ I contribute bug fixes, tests and documentation to open-source projects, mostly 
 - **Developer tooling** — [Chart.js](https://github.com/chartjs/Chart.js), [qq](https://github.com/JFryy/qq)
 - **Public-interest software** — [Integreat CMS](https://github.com/digitalfabrik/integreat-cms) (multilingual information platform for newcomers), [Open Food Network](https://github.com/openfoodfoundation/openfoodnetwork), [ClassroomIO](https://github.com/classroomio/classroomio) (education), [OpenAerialMap](https://github.com/hotosm/openaerialmap)
 
-Fixes have been merged into MDN Web Docs and Integreat CMS; others are under review. [All pull requests](https://github.com/search?q=author%3AYunxuanSheng+is%3Apr+-user%3AYunxuanSheng&type=pullrequests)
+Two merged fixes in Integreat CMS show how I approach small, scoped changes. I [masked passwords in form debug logs and added regression tests](https://github.com/digitalfabrik/integreat-cms/pull/4749) and [fixed inconsistent heading sizes in PDF exports](https://github.com/digitalfabrik/integreat-cms/pull/4748). [All pull requests](https://github.com/search?q=author%3AYunxuanSheng+is%3Apr+-user%3AYunxuanSheng&type=pullrequests)
 
 ## International outlook
 
