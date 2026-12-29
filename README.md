@@ -35,7 +35,7 @@ Interested in overseas roles and building products for international users, espe
 
 **Humanitarian OpenStreetMap Team (HOT)** — I contributed a [merged fix to OpenAerialMap](https://github.com/hotosm/openaerialmap/pull/424) so that mappers opening aerial imagery in JOSM get the correct zoom limit for each image. I’m in touch with the team about further frontend work and regression testing.
 
-**[Distribute Aid](https://distributeaid.org/)** — I’ve accepted an invitation to join a January 2027 session with the open-source tech team to explore how I can contribute to humanitarian logistics tools. I’m particularly interested in making needs assessments and shipment reports easier to use.
+**[Distribute Aid](https://distributeaid.org/)** — I’m in touch with the open-source tech team about volunteering and have accepted an invitation to a team discussion. I plan to contribute regularly, with a focus on making needs assessments and shipment reports easier for aid workers to use.
 
 I welcome projects in education, accessibility, community services and humanitarian support. **Open to remote, part-time technical volunteering**, usually **5–8 hours per week** with scope and timing agreed together. Nonprofits and public-interest projects are welcome to contact me via [email](mailto:yunxuansheng@outlook.com) or [LinkedIn](https://www.linkedin.com/in/yunxuan-sheng-1aa119241).
 
