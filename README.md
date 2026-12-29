@@ -16,16 +16,15 @@ Application source repositories remain private. The showcases contain screenshot
 
 ## Open-source contributions
 
-I contribute bug fixes, tests and documentation to open-source projects, mostly in accessibility, developer tooling and public-interest software.
+### Merged contributions
 
-- **Accessibility and web standards** — [axe-core](https://github.com/dequelabs/axe-core), [MDN Web Docs](https://github.com/mdn/content)
-- **Developer tooling** — [Chart.js](https://github.com/chartjs/Chart.js), [qq](https://github.com/JFryy/qq)
-- **Public-interest software** — [Integreat CMS](https://github.com/digitalfabrik/integreat-cms) (multilingual information platform for newcomers), [Open Food Network](https://github.com/openfoodfoundation/openfoodnetwork), [ClassroomIO](https://github.com/classroomio/classroomio) (education), [OpenAerialMap](https://github.com/hotosm/openaerialmap)
+- **Chart.js** — [Fixed a hang during chart creation](https://github.com/chartjs/Chart.js/pull/12636) when configuration fallbacks form a loop. Added regression tests for cycles involving callbacks.
+- **Integreat CMS** — On this multilingual platform for newcomers, I [fixed false reports of broken place links](https://github.com/digitalfabrik/integreat-cms/pull/4759), [masked passwords in form debug logs](https://github.com/digitalfabrik/integreat-cms/pull/4749) and [corrected page title sizing in PDF exports](https://github.com/digitalfabrik/integreat-cms/pull/4748).
+- **OpenAerialMap (HOT)** — [Fixed how imagery opens in JOSM](https://github.com/hotosm/openaerialmap/pull/424) so the map editor uses each image’s maximum supported zoom level.
+- **MDN Web Docs** — [Linked cookie change events to the cookie object definition in `CookieStore.get()`](https://github.com/mdn/content/pull/47110) and [corrected the report-only Content Security Policy header name](https://github.com/mdn/content/pull/46991).
+- **qq** — Added [benchmarks for codecs and end-to-end queries](https://github.com/JFryy/qq/pull/120) and [a YAML round-trip fuzz test](https://github.com/JFryy/qq/pull/121).
 
-Two merged fixes in Integreat CMS show how I approach small, scoped changes. I [masked passwords in form debug logs and added regression tests](https://github.com/digitalfabrik/integreat-cms/pull/4749) and [fixed inconsistent heading sizes in PDF exports](https://github.com/digitalfabrik/integreat-cms/pull/4748).
-
-- **OpenAerialMap** — [Use each image’s supported zoom limit when opening it in JOSM](https://github.com/hotosm/openaerialmap/pull/424).
-- **MDN Web Docs** — [Correct the report-only Content Security Policy header name](https://github.com/mdn/content/pull/46991).
+I’ve also submitted patches to [axe-core](https://github.com/dequelabs/axe-core), [Open Food Network](https://github.com/openfoodfoundation/openfoodnetwork) and [ClassroomIO](https://github.com/classroomio/classroomio).
 
 [All pull requests](https://github.com/search?q=author%3AYunxuanSheng+is%3Apr+-user%3AYunxuanSheng&type=pullrequests)
 
