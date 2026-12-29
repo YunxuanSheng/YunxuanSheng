@@ -20,7 +20,6 @@ Application source repositories remain private. The showcases contain screenshot
 
 - **Chart.js** — [Fixed a hang during chart creation](https://github.com/chartjs/Chart.js/pull/12636) when configuration fallbacks form a loop. Added regression tests for cycles involving callbacks.
 - **Integreat CMS** — On this multilingual platform for newcomers, I [fixed false reports of broken place links](https://github.com/digitalfabrik/integreat-cms/pull/4759), [masked passwords in form debug logs](https://github.com/digitalfabrik/integreat-cms/pull/4749) and [corrected page title sizing in PDF exports](https://github.com/digitalfabrik/integreat-cms/pull/4748).
-- **OpenAerialMap (HOT)** — [Fixed how imagery opens in JOSM](https://github.com/hotosm/openaerialmap/pull/424) so the map editor uses each image’s maximum supported zoom level.
 - **MDN Web Docs** — [Linked cookie change events to the cookie object definition in `CookieStore.get()`](https://github.com/mdn/content/pull/47110) and [corrected the report-only Content Security Policy header name](https://github.com/mdn/content/pull/46991).
 - **qq** — Added [benchmarks for codecs and end-to-end queries](https://github.com/JFryy/qq/pull/120) and [a YAML round-trip fuzz test](https://github.com/JFryy/qq/pull/121).
 
@@ -34,7 +33,11 @@ Interested in overseas roles and building products for international users, espe
 
 ## Technology for good
 
-I want to use technology to improve social well-being, especially in education, accessibility, community services, and humanitarian support. **Open to remote, part-time technical volunteering**, usually **5–8 hours per week** with scope and timing agreed together. Nonprofits and public-interest projects are welcome to contact me via [email](mailto:yunxuansheng@outlook.com) or [LinkedIn](https://www.linkedin.com/in/yunxuan-sheng-1aa119241).
+**Humanitarian OpenStreetMap Team (HOT)** — I contributed a [merged fix to OpenAerialMap](https://github.com/hotosm/openaerialmap/pull/424) so that mappers opening aerial imagery in JOSM get the correct zoom limit for each image. I’m in touch with the team about further frontend work and regression testing.
+
+**[Distribute Aid](https://distributeaid.org/)** — I’ve accepted an invitation to join a January 2027 session with the open-source tech team to explore how I can contribute to humanitarian logistics tools. I’m particularly interested in making needs assessments and shipment reports easier to use.
+
+I welcome projects in education, accessibility, community services and humanitarian support. **Open to remote, part-time technical volunteering**, usually **5–8 hours per week** with scope and timing agreed together. Nonprofits and public-interest projects are welcome to contact me via [email](mailto:yunxuansheng@outlook.com) or [LinkedIn](https://www.linkedin.com/in/yunxuan-sheng-1aa119241).
 
 ## Focus
 
