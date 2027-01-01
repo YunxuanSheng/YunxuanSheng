@@ -1,8 +1,8 @@
 # Yunxuan Sheng (Rango)
 
-**Frontend Engineer @ Tencent · Previously ByteDance · Product builder**
+**Frontend engineer at Tencent · Previously at ByteDance**
 
-I build user-facing products across AI, learning, and workflow tools. My work spans React and TypeScript interfaces, streaming AI experiences, frontend architecture, testing, and delivery automation. I hold an M.S. in Electrical and Computer Engineering from the University of Michigan.
+I build AI and learning tools with React and TypeScript. I’m especially interested in streaming interfaces, accessibility and testing. I hold an M.S. in Electrical and Computer Engineering from the University of Michigan.
 
 ## Selected work
 
@@ -14,33 +14,20 @@ I build user-facing products across AI, learning, and workflow tools. My work sp
 
 Application source repositories remain private. The showcases contain screenshots, documentation, and design notes.
 
-## Open-source contributions
+## Selected open-source fixes
 
-### Merged contributions
-
-- **Chart.js** — [Fixed a hang during chart creation](https://github.com/chartjs/Chart.js/pull/12636) when configuration fallbacks form a loop. Added regression tests for cycles involving callbacks.
-- **Integreat CMS** — On this multilingual platform for newcomers, I [fixed false reports of broken place links](https://github.com/digitalfabrik/integreat-cms/pull/4759), [masked passwords in form debug logs](https://github.com/digitalfabrik/integreat-cms/pull/4749) and [corrected page title sizing in PDF exports](https://github.com/digitalfabrik/integreat-cms/pull/4748).
-- **MDN Web Docs** — [Linked cookie change events to the cookie object definition in `CookieStore.get()`](https://github.com/mdn/content/pull/47110) and [corrected the report-only Content Security Policy header name](https://github.com/mdn/content/pull/46991).
-- **qq** — Added [benchmarks for codecs and end-to-end queries](https://github.com/JFryy/qq/pull/120) and [a YAML round-trip fuzz test](https://github.com/JFryy/qq/pull/121).
-
-I’ve also submitted patches to [axe-core](https://github.com/dequelabs/axe-core), [Open Food Network](https://github.com/openfoodfoundation/openfoodnetwork) and [ClassroomIO](https://github.com/classroomio/classroomio).
-
-[All pull requests](https://github.com/search?q=author%3AYunxuanSheng+is%3Apr+-user%3AYunxuanSheng&type=pullrequests)
-
-## International outlook
-
-Interested in overseas roles and building products for international users, especially in **Japan**, as well as Singapore, Malaysia, the United States, Australia, New Zealand, and the UAE. I hold the **JLPT N4 certificate** and continue to study Japanese.
+- **Chart.js** — [Fixed an infinite loop during chart creation](https://github.com/chartjs/Chart.js/pull/12636) when configuration fallbacks form a cycle. Added regression tests for cycles involving callbacks.
+- **Enketo** — [Corrected the ES module entry point](https://github.com/enketo/enketo/pull/1654) so Node.js applications can import `transform` from `enketo-transformer`.
 
 ## Technology for good
 
-**Humanitarian OpenStreetMap Team (HOT)** — I contributed a [merged fix to OpenAerialMap](https://github.com/hotosm/openaerialmap/pull/424) so that mappers opening aerial imagery in JOSM get the correct zoom limit for each image. I’m in touch with the team about further frontend work and regression testing.
+- **OpenAerialMap** — [Fixed the zoom limit for imagery opened in JOSM](https://github.com/hotosm/openaerialmap/pull/424) so mappers can use the detail available in each image.
+- **Integreat CMS** — [Fixed false broken-link warnings](https://github.com/digitalfabrik/integreat-cms/pull/4759) for editors publishing local information for newcomers. The CMS now recognizes both place URL formats supported by the app.
 
-**[Distribute Aid](https://distributeaid.org/)** — I’m in touch with the open-source tech team about volunteering and have accepted an invitation to a team discussion. I plan to contribute regularly, with a focus on making needs assessments and shipment reports easier for aid workers to use.
+I’m available for remote technical volunteering in education, accessibility and humanitarian support, usually 5–8 hours a week.
 
-I welcome projects in education, accessibility, community services and humanitarian support. **Open to remote, part-time technical volunteering**, usually **5–8 hours per week** with scope and timing agreed together. Nonprofits and public-interest projects are welcome to contact me via [email](mailto:yunxuansheng@outlook.com) or [LinkedIn](https://www.linkedin.com/in/yunxuan-sheng-1aa119241).
+## Get in touch
 
-## Focus
+I’m open to international roles, especially in Japan. I’ve passed JLPT N4 and continue to study Japanese.
 
-React · TypeScript · Next.js · AI product interfaces · accessibility · testing and CI/CD
-
-[LinkedIn](https://www.linkedin.com/in/yunxuan-sheng-1aa119241) · [Admitigo](https://www.admitigo.com/) · [Japanese Study](https://www.admitigo.com/study)
+[Email](mailto:yunxuansheng@outlook.com) · [LinkedIn](https://www.linkedin.com/in/yunxuan-sheng-1aa119241) · [Admitigo](https://www.admitigo.com/) · [Japanese Study](https://www.admitigo.com/study)
